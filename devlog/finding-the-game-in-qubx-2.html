@@ -1,0 +1,495 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Finding the game in Qubx 2 · Iconic Games Devlog</title>
+    <meta
+      name="description"
+      content="Qubx 2 started as a straight remake of our 2002 game. A timeline of how it found its structure, from rebuilding the original to full release."
+    />
+    <meta name="theme-color" content="#080c10" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <link
+      rel="canonical"
+      href="https://iconicgames.com/devlog/finding-the-game-in-qubx-2.html"
+    />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Iconic Games" />
+    <meta property="og:title" content="Finding the game in Qubx 2" />
+    <meta
+      property="og:description"
+      content="From a straight remake of our 2002 game to full release: a timeline of what changed, what we got wrong, and what playtesting taught us."
+    />
+    <meta
+      property="og:url"
+      content="https://iconicgames.com/devlog/finding-the-game-in-qubx-2.html"
+    />
+    <meta
+      property="og:image"
+      content="https://iconicgames.com/assets/devlog/qubx-2-full-release-social.jpg"
+    />
+    <meta
+      property="og:image:alt"
+      content="Qubx 2 full release: a glowing cube in space, out of Early Access"
+    />
+    <meta property="article:published_time" content="2026-12-03" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="../assets/favicon.png" type="image/png" />
+    <link rel="stylesheet" href="../styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="shell header-inner">
+        <a class="studio-brand" href="../" aria-label="Iconic Games home">
+          <span class="studio-logo"
+            ><img
+              src="../assets/iconic-games-logo.png"
+              alt="Iconic Games"
+              width="64"
+              height="64"
+          /></span>
+        </a>
+        <nav class="site-nav" aria-label="Main navigation">
+          <a href="../#qubx-2">Qubx 2</a
+          ><a href="./" aria-current="true">Devlog</a
+          ><a href="../#more-games">More games</a
+          ><a href="../#studio">The studio</a>
+        </nav>
+        <a
+          class="header-cta"
+          href="https://store.steampowered.com/app/3856500/Qubx_2/"
+          >Get Qubx 2 <span aria-hidden="true">↗</span></a
+        >
+      </div>
+    </header>
+    <main id="main">
+      <article class="post shell">
+        <header class="post-header">
+          <p class="eyebrow">
+            <a href="./">Devlog</a> <span class="eyebrow-divider">/</span> Qubx 2
+          </p>
+          <h1>Finding the game in Qubx 2</h1>
+          <p class="post-meta">
+            <time datetime="2026-12-03">December 3, 2026</time>
+          </p>
+        </header>
+
+        <figure class="post-cover">
+          <img
+            src="../assets/devlog/qubx-2-full-release.webp"
+            alt="Qubx 2 full release artwork: a glowing cube in space above the words “Out of Early Access”."
+            width="1600"
+            height="900"
+            fetchpriority="high"
+          />
+        </figure>
+
+        <div class="post-body">
+          <p>
+            Qubx 2 started back in May 2025 as a straight remake of Qubx, the
+            casual Windows game we made back in 2002 as Iconic Games. We
+            remained friends in the intervening decades, and while we had long
+            lost the source we still had binaries and could play it. For years
+            we had discussed whether we could bring it up to date.
+          </p>
+          <div class="figure-pair">
+            <figure class="post-figure">
+              <img
+                src="../assets/devlog/qubx-2002.webp"
+                alt="The original Qubx from 2002: a white cube with shape cutouts on a black screen, with level, score, and next shape panels on the right."
+                width="1600"
+                height="900"
+                loading="lazy"
+              />
+              <figcaption>Qubx – 2002</figcaption>
+            </figure>
+            <figure class="post-figure">
+              <img
+                src="../assets/screenshots/spiral-finale.webp"
+                alt="Qubx 2 in 2026: a glowing glass cube in space, with shapes curving toward it along spiral beams."
+                width="1600"
+                height="900"
+                loading="lazy"
+              />
+              <figcaption>Qubx 2 – 2026</figcaption>
+            </figure>
+          </div>
+
+          <section class="timeline-entry" aria-labelledby="rebuilding">
+            <h2 id="rebuilding">
+              <span class="timeline-date"
+                >May to July 2025<span class="visually-hidden">:</span></span
+              >
+              Rebuilding Qubx
+            </h2>
+            <p>
+              With no source we decided to just playtest and eyeball the feel.
+              The original Qubx was very arcade-y and straightforward. Shapes
+              fly in, you turn the cube to match them, and score points, and
+              the only goal is a high score. There were three different music
+              tracks, and a purely decorative animated cell background.
+            </p>
+            <p>
+              The first job was rebuilding that in Godot and getting the feel
+              right, which was mainly about the snappiness of the cube, the view
+              angle, and getting the mouse drag correct with arcball rotation. I
+              distinctly remember Shades spending a lot of time getting this
+              right back in 2002, and it seemed to take a long time in 2025 as
+              well, despite AI help. Iterating on the visuals and feel got us to
+              a place by the end of July where the game played largely like the
+              original.
+            </p>
+          </section>
+
+          <section class="timeline-entry" aria-labelledby="playable">
+            <h2 id="playable">
+              <span class="timeline-date"
+                >July to December 2025<span class="visually-hidden"
+                  >:</span
+                ></span
+              >
+              “Be More Playable, Please”
+            </h2>
+            <p>
+              The game worked, but it was still very hard to pick up, and the
+              cell background was quite noisy. Shogz pushed strongly for a
+              simpler background, so we worked through some variants (though a
+              dimmed version of the cells is still there in Quick Play!).
+            </p>
+            <p>
+              We also spent a long time on layout, arrival lanes, and adding
+              features like the wavy beam that indicates a shape is on the other
+              side.
+            </p>
+            <figure class="post-figure">
+              <img
+                src="../assets/devlog/qubx-2-sept-2025.webp"
+                alt="Qubx 2 in September 2025: a cube with glowing shape faces and a laser beam, with dimmed cells at the edges of the screen."
+                width="1280"
+                height="800"
+                loading="lazy"
+              />
+              <figcaption>Qubx 2 in September 2025.</figcaption>
+            </figure>
+            <p>
+              When we first released the original game, we didn’t know what we
+              were doing and had limited playtesting, so these kinds of
+              getting-started problems were invisible to us. This time, we had
+              folks like Lef and Malc giving it a go and offering feedback,
+              which helped immensely.
+            </p>
+            <p>
+              This was also when we started iterating beyond the basic game with
+              special modes:
+            </p>
+            <ul>
+              <li>
+                <strong>Hidden Cube</strong> (July 2025): The cube vanishes and
+                you have to match from the laser alone. Through rounds of
+                external playtesting, we found this absolutely killed the
+                experience, so the current phantom cube paints back faces as you
+                make matches instead.
+              </li>
+              <li>
+                <strong>Single Shape</strong> (August 2025): Every incoming
+                shape is the same.
+              </li>
+              <li>
+                <strong>Beat-Aligned Spawning</strong> (September 2025): People
+                liked the music tracks, so we tried timing the spawns to the beat
+                to add rhythm game elements. This had the side effect of making
+                the game far harder on faster tracks, which needed tuning all the
+                way up to release.
+              </li>
+            </ul>
+            <figure class="post-figure">
+              <img
+                src="../assets/screenshots/phantom-cube.webp"
+                alt="Phantom Cube mode: the cube's faces are hidden and paint back in as shapes are matched."
+                width="1600"
+                height="900"
+                loading="lazy"
+              />
+              <figcaption>
+                Hidden Cube became the Phantom Cube: faces paint back in as you
+                match.
+              </figcaption>
+            </figure>
+            <p>
+              By December, we had added Steam integration with achievements and
+              leaderboards, Steam Deck support, and translations.
+            </p>
+          </section>
+
+          <section class="timeline-entry" aria-labelledby="early-access">
+            <h2 id="early-access">
+              <span class="timeline-date"
+                >31 Jan 2026<span class="visually-hidden">:</span></span
+              >
+              Early Access
+            </h2>
+            <p>
+              We were running into problems distributing test builds, so we
+              decided to launch into Early Access. In hindsight, this was a
+              mistake! We gave up some visibility when we really should have
+              used Steam’s playtest feature instead, so we missed out on
+              eligibility for Next Fest in the year.
+            </p>
+            <p>
+              The Early Access feedback revealed that while the game was fun for
+              a few minutes, it lacked long-term structure and gave players no
+              reason to return. That is what you might expect for a 2002 arcade
+              game that was entirely structured around a high score table, but
+              it was still something we wanted to address. Shogz, in particular,
+              pushed hard to add roguelike elements: introducing a currency,
+              defined runs, and a light story framework.
+            </p>
+            <p>
+              We also started leaning more heavily into agentic development as
+              the coding models improved, building out a more extensive testing
+              and replay system that reproduces games from player inputs and
+              allows matching results. This proved critical as we added more and
+              more sequences and directions, beyond what we could comfortably
+              run through manually.
+            </p>
+          </section>
+
+          <section class="timeline-entry" aria-labelledby="runs">
+            <h2 id="runs">
+              <span class="timeline-date"
+                >March – May 2026<span class="visually-hidden">:</span></span
+              >
+              Runs
+            </h2>
+            <p>
+              We added what was first called Story Mode, then renamed to Run
+              Mode, which quickly became the default experience. In this mode, a
+              wobbly space monster throws shapes at you, and your job is to stop
+              them. We divided a run into five chapters with fixed level sets,
+              interspersed with shop phases where you can spend qubits on
+              power-ups.
+            </p>
+            <div class="figure-pair figure-pair-16x10">
+              <figure class="post-figure">
+                <img
+                  src="../assets/devlog/qubx-2-march-2026.webp"
+                  alt="Chapter one of a run in March 2026: faint outlines of shapes float in space around the cube."
+                  width="1280"
+                  height="800"
+                  loading="lazy"
+                />
+                <figcaption>An early run, March 2026.</figcaption>
+              </figure>
+              <figure class="post-figure">
+                <img
+                  src="../assets/screenshots/qubit-shop.webp"
+                  alt="The Qubit Shop offers powerups and an extra life between chapters."
+                  width="1600"
+                  height="1005"
+                  loading="lazy"
+                />
+                <figcaption>The Qubit Shop, between chapters.</figcaption>
+              </figure>
+            </div>
+            <p>
+              The initial set of power-ups felt arbitrary and unpolished, but
+              once the structure was in place, we could iterate rapidly. We
+              tuned combo windows, adjusted qubit earning rates, and tweaked
+              power-up prices based on playstyles. During this phase, we also
+              reduced the run length to five levels per chapter, introduced
+              fixed special mode events to give rhythm to the run, and added
+              quality-of-life improvements like separated leaderboards and
+              achievements.
+            </p>
+          </section>
+
+          <section class="timeline-entry" aria-labelledby="first-play">
+            <h2 id="first-play">
+              <span class="timeline-date"
+                >July to October 2026<span class="visually-hidden"
+                  >:</span
+                ></span
+              >
+              First Play and Replayability
+            </h2>
+            <p>
+              With a core loop that felt good, we still faced two issues. First,
+              new players found the game consistently too hard to get into, as
+              the tutorial didn’t teach key mechanics effectively. Second, once
+              you completed a run, there wasn’t anywhere to go or much of a
+              celebration.
+            </p>
+            <p>For new players, we added a few things:</p>
+            <ul>
+              <li>
+                <strong>Demo</strong> (July): so you can try before you buy
+              </li>
+              <li>
+                <strong>Difficulty</strong> (July): Easy mode got slower shapes,
+                longer reaction windows, more forgiving special modes, and a
+                translucent cube that lets you see upcoming shapes on other
+                lanes. We wanted players to be able to complete runs, while
+                building long-term replayability.
+              </li>
+              <li>
+                <strong>Level Zero</strong> (August): We revamped the tutorial
+                into a clear stage that pauses gameplay to walk through mechanics
+                step-by-step: turning, matching, lasers, slams, power-ups, and
+                combos.
+              </li>
+              <li>
+                <strong>Retries</strong> (August): Based on playtest feedback, we
+                let players restart individual chapters rather than the entire
+                run. When that made completion too easy, we limited retries to a
+                fixed count per run, striking a solid balance.
+              </li>
+            </ul>
+            <p>For replayability we added:</p>
+            <ul>
+              <li>
+                <strong>Leftover qubits</strong> (July 2026): When you finish a
+                run, 10% of the unspent qubits add to your next run.
+              </li>
+              <li>
+                <strong>Challenges</strong> (August 2026): Inspired by Balatro’s
+                challenge modes, we created 20 challenges with custom rules
+                across four unlockable tiers. Each required careful tuning to
+                feel fair and engaging.
+              </li>
+              <li>
+                <strong>Keep Going</strong> (October 2026): We added end-of-run
+                options allowing players to immediately transition into higher
+                difficulty levels, challenge modes, or an endless Quick Play
+                mode.
+              </li>
+            </ul>
+            <p>
+              We also enhanced the narrative presentation with pixel art chapter
+              headers and special final chapter events, including a boss attack
+              that repaints cube faces and a spiral mode where incoming shapes
+              curve along their paths.
+            </p>
+            <div class="figure-pair figure-pair-16x10">
+              <figure class="post-figure">
+                <img
+                  src="../assets/devlog/qubx-2-sept-2026.webp"
+                  alt="Chapter five of a run in September 2026: the monster's tentacles surround the cube while a banner shows the track now playing."
+                  width="1600"
+                  height="1005"
+                  loading="lazy"
+                />
+                <figcaption>Chapter 5 of a run, September 2026.</figcaption>
+              </figure>
+              <figure class="post-figure">
+                <img
+                  src="../assets/screenshots/first-contact.webp"
+                  alt="A pixel art radar screen introduces the First Contact chapter."
+                  width="1600"
+                  height="1005"
+                  loading="lazy"
+                />
+                <figcaption>A pixel art chapter header.</figcaption>
+              </figure>
+            </div>
+          </section>
+
+          <section class="timeline-entry" aria-labelledby="full-release">
+            <h2 id="full-release">
+              <span class="timeline-date"
+                >November 2026<span class="visually-hidden">:</span></span
+              >
+              Full release
+            </h2>
+            <p>
+              We left Early Access in November once the game felt complete and
+              polished. Since then, we’ve added updates to make the monster more
+              reactive, included seasonal theme support (like a potentially
+              obnoxious Christmas theme pack), and added Song Attack to the
+              Music Gallery. The Music Gallery previously only allowed starting
+              Quick Play on specific unlocked tracks, but Song Attack introduces
+              a one-song, single-life high-score mode with more aggressive spawn
+              patterns. Hopefully, it’s a fun quick hit of Qubx!
+            </p>
+          </section>
+
+          <section class="timeline-entry" aria-labelledby="using-ai">
+            <h2 id="using-ai">Using AI</h2>
+            <p>
+              There is no question that AI made this project possible as a side
+              project for us. It also introduced a whole new set of problems.
+              Adding functionality is incredibly easy, but keeping the
+              experience consistent and avoiding breaking functionality is
+              extremely hard.
+            </p>
+            <p>
+              Much of the work went into testing and validation. We have about
+              1.6 lines of test for every line of game, though that in itself
+              required some extensive iteration on what is actually worth
+              testing and sensible to test. On top of that the replay system has
+              about 150 sequences that get replayed against gold standards.
+            </p>
+            <p>
+              We reviewed every change, but the reviews over time moved towards
+              more screenshots, more visuals, and more flows, rather than
+              reviewing each line of code directly.
+            </p>
+          </section>
+
+          <section class="timeline-entry" aria-labelledby="looking-back">
+            <h2 id="looking-back">Looking back</h2>
+            <p>
+              It was surprisingly hard to find the underlying structure for a
+              game we originally built almost 25 years ago, and I’m not sure we
+              solved everything. However, playtest feedback proved invaluable:
+              we only wish we had gathered more of it sooner to fix paper cuts
+              like loud default audio or missing settings access in the pause
+              menu.
+            </p>
+            <p>
+              Game design is in a funny place right now: I suspect we could now
+              have Fable or Astra one-shot recreate Qubx 2 on its own, but what
+              they can’t recreate is the myriad decisions that make the game
+              playable (or not!): in the end, those come down to taste and
+              iteration. Fun is about feel, and there isn’t any amount of token
+              spend that can tell you what feels fun to you!
+            </p>
+            <p>
+              We’re glad to have brought Qubx back though, and hope you all
+              enjoy playing!
+            </p>
+          </section>
+        </div>
+
+        <footer class="post-footer">
+          <div class="hero-actions">
+            <a
+              class="button button-primary"
+              href="https://store.steampowered.com/app/3856500/Qubx_2/"
+              >Qubx 2 on Steam <span aria-hidden="true">↗</span></a
+            >
+            <a
+              class="button button-secondary"
+              href="https://iconicgame.itch.io/qubx-2"
+              >Qubx 2 on itch.io <span aria-hidden="true">↗</span></a
+            >
+          </div>
+          <a class="text-link" href="./"
+            ><span aria-hidden="true">←</span> All devlog posts</a
+          >
+        </footer>
+      </article>
+    </main>
+    <footer class="site-footer shell">
+      <p>© 2026 Iconic Games</p>
+      <nav aria-label="Footer navigation">
+        <a href="https://store.steampowered.com/developer/IconicGames">Steam</a
+        ><a href="https://iconicgame.itch.io/qubx-2">itch.io</a
+        ><a href="./">Devlog</a><a href="../skunkworks.html">Skunkworks</a
+        ><a href="#main">Back to top <span aria-hidden="true">↑</span></a>
+      </nav>
+    </footer>
+  </body>
+</html>

@@ -123,3 +123,41 @@ matches the current smaller mark. Web screenshots retain the complete frame.
 
 These are local browser and automated accessibility checks, not a claim of
 formal accessibility certification or tests on physical mobile devices.
+
+## December 2026 update
+
+Qubx 2 left Early Access on November 12, 2026. Verified December 3, 2026 on
+the Steam store page: full release date, US$2.99 price, free demo, platforms,
+seven interface languages, achievements, leaderboards, Steam Cloud saves, and
+the 16-track soundtrack. The itch.io page now returns HTTP 200 and lists
+Windows, macOS, and Linux.
+
+- Homepage copy, FAQ, and the press fact sheet no longer describe Early
+  Access. Feature cards follow the current store description: Run mode with
+  Keep Going, Challenges, and Quick Play with Song Attack.
+- New official trailer: https://www.youtube.com/watch?v=hVPsRQGKgwI
+  ("Qubx 2 Trailer", Iconic Games, confirmed through YouTube's oEmbed
+  endpoint). `site.js` now reads the video ID from the trailer link.
+- Skunkworks lists active prototypes only. The Psychogorilla pages remain at
+  their URLs but are no longer linked.
+- Added `devlog/` with the first post, "Finding the game in Qubx 2", from the
+  owner's Qubx 2 Timeline document. The post text follows the document
+  verbatim; the 2002/2026 comparison and the dated development shots come
+  from `Documents/qubx-timeline/`.
+
+| Site asset                                    | Source                                                                         |
+| --------------------------------------------- | ------------------------------------------------------------------------------ |
+| `assets/trailer-poster.webp`                  | New trailer's `maxresdefault.jpg`, converted to WebP                           |
+| `assets/screenshots/combo-powerups.webp`      | `Documents/qubxassets/glass-screenshots/glass_05_ch4_powerups_combo.png`       |
+| `assets/screenshots/phantom-cube.webp`        | `Documents/qubxassets/glass-screenshots/glass_08_phantom_cube.png`             |
+| `assets/screenshots/spiral-finale.webp`       | `Documents/qubxassets/glass-screenshots/glass_07_spiral_curved_beams.png`      |
+| `assets/devlog/qubx-2-full-release.webp`      | `Documents/qubx2-release/qubx2_release_b_full_release_1920x1080.png`           |
+| `assets/devlog/qubx-2-full-release-social.jpg`| Same source, 1200x675 JPEG for link previews                                   |
+| `assets/devlog/qubx-2002.webp`                | `Documents/qubx-timeline/qubx-orig.png`, padded to 16:9 with black             |
+| `assets/devlog/qubx-2-sept-2025.webp`         | `Documents/qubx-timeline/2025-09-04__ui_screenshot_20250903_175738.png`        |
+| `assets/devlog/qubx-2-march-2026.webp`        | `Documents/qubx-timeline/2026-03-31__screenshots_screenshot_2026-03-28_22-48-43_001.png` |
+| `assets/devlog/qubx-2-sept-2026.webp`         | `Documents/qubx-timeline/debug_screenshot_2026-09-05_15-13-47_006_2940x1846_logical_1280x803.png`, resized to 1600x1005 |
+
+Screenshots are resized to 1600x900 and compressed, with the full frame kept.
+The press kit adds the original PNGs for the three new screenshots and the
+full release key art, plus the updated fact sheet.

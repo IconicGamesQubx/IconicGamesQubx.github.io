@@ -553,10 +553,6 @@ html { scroll-padding-top: 1rem; }
 .card-actions .btn { font-size: 0.65rem; letter-spacing: 0.08em; padding: 0.65rem 0.9rem; }
 .card-download { display: inline-flex; align-items: center; min-height: 44px; font-size: 0.75rem; color: var(--ink); text-underline-offset: 4px; }
 .card-download:hover { color: var(--accent); }
-.archive-section { margin-top: 3.5rem; }
-.archive-intro { font-size: 0.8rem; line-height: 1.7; color: var(--ink-dim); margin: -0.25rem 0 1.5rem; }
-.archive-section .experiment-card { border-style: dashed; }
-@media (min-width: 700px) { .archive-section .experiment-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 640px) {
   .directory-heading { align-items: flex-start; flex-direction: column; gap: 0.75rem; }
   .experiment-card { padding: 1.25rem; }

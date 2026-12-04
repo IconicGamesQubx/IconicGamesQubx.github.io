@@ -19,7 +19,11 @@ local IP address with port 4173. Stop the server with Ctrl-C.
 - `index.html`: Qubx 2, Classic downloads, studio, community, and press links.
 - `styles.css`: homepage layout and responsive styles. Colors follow Qubx 2.
 - `site.js`: replaces the trailer link with an inline YouTube player when used.
+  It reads the video ID from the trailer link in `index.html`, so a new
+  trailer only needs the two `watch?v=` links and `assets/trailer-poster.webp`.
 - `skunkworks*.html` and `skunkworks.css`: prototype pages and build histories.
+- `devlog/`: the devlog index and one HTML page per post, styled by
+  `styles.css`. Post images live in `assets/devlog/`.
 - `assets/`: local artwork and optimized screenshots. Font licenses are in
   `assets/fonts/`. All homepage resources are local until the trailer is played.
 - `downloads/qubx-2-press-kit.zip`: original PNG artwork/screenshots and the
@@ -30,6 +34,13 @@ sheet together, then refresh the fact sheet inside the ZIP. Keep the soundtrack
 policy aligned with Qubx2's canonical `CREDITS.md` and the Steam disclosure.
 The research record in `docs/site-refresh.md` records asset provenance and
 items to verify before publication.
+
+## Adding a devlog post
+
+1. Copy `devlog/finding-the-game-in-qubx-2.html` to a new slug and replace the
+   title, description, canonical and `og:` URLs, date, and body.
+2. Add a `post-card` for it at the top of `devlog/index.html` (newest first).
+3. Point the homepage "From the devlog" card at the newest post.
 
 ## Verification
 
