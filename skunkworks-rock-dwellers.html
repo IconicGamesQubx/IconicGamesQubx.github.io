@@ -27,9 +27,7 @@
 
     <main id="main">
 
-    <article class="project" id="rd-project" data-dwg="001">
-      <div class="stamp">PROTOTYPE</div>
-
+    <article class="project" id="rd-project">
       <header class="project-header">
         <div>
           <h1 class="project-title">ROCK DWELLERS</h1>
@@ -41,12 +39,12 @@
       <p class="blurb">
         Top-down stealth-survival. You run a tiny mining colony in hostile space.
         Dispatch ships between asteroids to grow the operation, but bigger swarms are
-        easier to spot. The core tension: grow vs. hide.
+        easier to spot.
       </p>
 
       <table class="spec-table">
         <tr><td>GENRE</td><td>Stealth-survival, top-down, real-time</td></tr>
-        <tr><td>PLATFORM</td><td>Windows x64, self-contained</td></tr>
+        <tr><td>PLATFORM</td><td>Windows x64</td></tr>
         <tr><td>ENGINE</td><td>Godot</td></tr>
         <tr><td>STATUS</td><td>Prototype v0.5: rich zones and fleet dispatch</td></tr>
       </table>
@@ -63,15 +61,9 @@
       </div>
     </article>
 
-    <section class="project project-log" id="rd-devlog" aria-labelledby="devlog-title" data-dwg="001">
-      <div class="stamp stamp-log">DEVLOG</div>
-
+    <section class="project" id="rd-devlog" aria-labelledby="devlog-title">
       <header class="project-header">
-        <div>
-          <h2 class="project-title" id="devlog-title">Development log</h2>
-          <div class="project-subtitle">build history</div>
-        </div>
-        <div class="status-tag">5 BUILDS</div>
+        <h2 class="project-title" id="devlog-title">Development log</h2>
       </header>
 
       <ol class="log">
@@ -82,8 +74,8 @@
             <strong>Rich zones + fleet dispatch.</strong>
             <div class="log-section"><em>New</em>
               <ul>
-                <li>Asteroids carry quality tiers with a rich-zone cluster bias; hostiles spawn and target there too, so the best ground is also the loudest.</li>
-                <li>Fleet dispatch fans across targets: mid-launch retarget when you click a second asteroid, plus queue-aware launcher tolerance so a 50-ship backlog clears in seconds instead of trickling.</li>
+                <li>Asteroids carry quality tiers, with the best clustered into rich zones; hostiles spawn and target there too, so the best ground is also the loudest.</li>
+                <li>Fleet dispatch fans across targets: click a second asteroid to retarget mid-launch, and a 50-ship backlog clears in seconds instead of trickling.</li>
               </ul>
             </div>
             <div class="log-section"><em>Changes</em>
@@ -91,7 +83,6 @@
                 <li>Orbit insertion tightened to land ships on the ring instead of drifting high.</li>
               </ul>
             </div>
-            <span class="log-note">Watching a launcher fan out across a 50-ship backlog finally feels like a fleet, not a conga line.</span>
           </div>
         </li>
         <li class="log-entry">
@@ -109,11 +100,10 @@
             </div>
             <div class="log-section"><em>Changes</em>
               <ul>
-                <li>Orbit insertion and landing visibly smoother (cruise-then-flip handover, spiral descent).</li>
+                <li>Orbit insertion and landing visibly smoother.</li>
                 <li>Base now an octagon; asteroids drawn as rough polygons; concurrent ships take distinct arcs.</li>
               </ul>
             </div>
-            <span class="log-note">The heat overlay turns "are they about to spot me?" from a hunch into a read.</span>
           </div>
         </li>
         <li class="log-entry">
@@ -133,7 +123,6 @@
                 <li>Orbit entry smoother; ships face along tangent while queued.</li>
               </ul>
             </div>
-            <span class="log-note">Clusters give the map character: each region reads differently. Halving resources does some of depletion's job cheaply, a nice preview of where real depletion will hurt.</span>
           </div>
         </li>
         <li class="log-entry">
@@ -149,7 +138,7 @@
             </div>
             <div class="log-section"><em>Changes</em>
               <ul>
-                <li>Loaded ships fly slower than empty ones (mass-scaled physics).</li>
+                <li>Loaded ships fly slower than empty ones.</li>
               </ul>
             </div>
             <div class="log-section"><em>Fixes</em>
@@ -157,7 +146,6 @@
                 <li>Hostile target selection cleaned up.</li>
               </ul>
             </div>
-            <span class="log-note">"Turtle on one rock" is dead: the queue pushes you to spread. Loaded ships being slower quietly makes geometry matter without a single numerical UI.</span>
           </div>
         </li>
         <li class="log-entry">
@@ -167,20 +155,13 @@
             <strong>MVP: core loop playable.</strong>
             <div class="log-section"><em>New</em>
               <ul>
-                <li>Core dispatch/mine/return loop. Tested up to 348 ships in flight.</li>
-                <li>One hostile patrolling on a weighted-random wandering orbit; detection ends the run.</li>
+                <li>Core dispatch/mine/return loop.</li>
+                <li>One hostile on a wandering patrol orbit; detection ends the run.</li>
               </ul>
             </div>
-            <span class="log-note">The tension is real. Asteroids don't deplete yet, so "turtle on one safe rock" is too viable: that's the next build's job.</span>
           </div>
         </li>
       </ol>
-
-      <p class="log-footer">
-        One entry per playable build. Each entry summarises<br>
-        what's new, what's broken, and what it <em>felt like</em> to play.
-      </p>
-
     </section>
 
     <div class="btn-row"><a class="btn" href="skunkworks.html">← ALL EXPERIMENTS</a></div>

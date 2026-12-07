@@ -1,0 +1,5 @@
+# GitHub Pages builds this site with Jekyll, which would otherwise publish
+# the working notes below as pages on iconicgames.com.
+exclude:
+  - README.md
+  - docs

@@ -1,7 +1,8 @@
 # Iconic Games website
 
 Static HTML, CSS, and a small progressive enhancement for the YouTube trailer.
-GitHub Pages serves the files directly. There is no build step.
+GitHub Pages serves the files directly. There is no build step. `_config.yml`
+only keeps `README.md` and `docs/` off the published site.
 
 ## Local preview
 

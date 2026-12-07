@@ -17,7 +17,6 @@
   --text: #f0f3f3;
   --muted: #a4b2b8;
   --cyan: #33ffcc;
-  --magenta: #ff65bd;
   --line: #2a343b;
   --display: "Bungee", "Arial Black", sans-serif;
   --mono: "VCR OSD Mono", ui-monospace, monospace;
@@ -185,12 +184,6 @@ img {
   gap: 9px;
   font-size: 11px;
 }
-.status-light {
-  width: 6px;
-  height: 6px;
-  background: var(--cyan);
-  display: inline-block;
-}
 .eyebrow-divider {
   color: #6c8b82;
   padding-inline: 3px;
@@ -274,21 +267,11 @@ h1 > span {
 .watch-link {
   display: inline-flex;
   align-items: center;
-  gap: 16px;
+  gap: 12px;
   margin-top: 22px;
   font-size: 12px;
   text-decoration: none;
   min-height: 44px;
-}
-.small-play {
-  display: grid;
-  place-items: center;
-  height: 32px;
-  width: 32px;
-  border: 1px solid #477768;
-  border-radius: 50%;
-  color: var(--cyan);
-  font-size: 9px;
 }
 .hero-divider {
   padding-block: 23px;
@@ -431,25 +414,13 @@ h2 {
 }
 .feature {
   border-top: 1px solid #3b4c50;
-  padding-top: 18px;
-}
-.feature-number {
-  display: flex;
-  justify-content: space-between;
-  color: var(--cyan);
-  font: 11px var(--mono);
-}
-.feature:nth-child(2) .feature-number {
-  color: var(--magenta);
-}
-.feature:nth-child(3) .feature-number {
-  color: #c4a3ff;
+  padding-top: 22px;
 }
 .feature h3 {
   font-size: 22px;
   font-weight: 600;
   letter-spacing: -0.025em;
-  margin-block: 22px 12px;
+  margin-bottom: 12px;
 }
 .feature p {
   color: var(--muted);
@@ -475,17 +446,9 @@ h2 {
   object-fit: cover;
 }
 figcaption {
-  display: flex;
-  justify-content: space-between;
-  gap: 8px;
   margin-top: 12px;
   font-size: 11px;
   color: var(--muted);
-}
-figcaption > span:last-child {
-  white-space: nowrap;
-  color: var(--cyan);
-  font-family: var(--mono);
 }
 .details-section {
   display: grid;
@@ -608,9 +571,9 @@ figcaption > span:last-child {
   padding-block: 74px 56px;
 }
 .page-intro h1 {
-  margin-block: 22px 18px;
+  margin-block: 0 18px;
 }
-.page-intro > p:not(.eyebrow) {
+.page-intro > p {
   color: #bac7cc;
   font-size: 17px;
   max-width: 560px;
@@ -706,7 +669,6 @@ figcaption > span:last-child {
   margin-block: 36px;
 }
 .post-figure figcaption {
-  display: block;
   font-size: 12px;
   line-height: 1.6;
 }
@@ -762,19 +724,6 @@ figcaption > span:last-child {
   padding: 34px;
   border: 1px solid #354449;
 }
-.project-topline {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  gap: 12px;
-  align-items: center;
-}
-.project-tag {
-  color: var(--muted);
-  font-size: 10px;
-  padding: 3px 8px;
-  border: 1px solid var(--line);
-}
 .more-grid h3 {
   font-size: 30px;
   line-height: 1.2;
@@ -785,7 +734,7 @@ figcaption > span:last-child {
   display: flex;
   gap: 18px;
   align-items: center;
-  margin-block: 30px 22px;
+  margin-bottom: 22px;
 }
 .classic-heading img {
   width: 52px;
@@ -818,17 +767,12 @@ figcaption > span:last-child {
     linear-gradient(90deg, #8dbddb07 1px, transparent 1px);
   background-size: 22px 22px;
 }
+/* Match the Classic heading's icon height so the two cards line up. */
 .skunkworks-project h3 {
-  margin-block: 35px 28px;
   display: flex;
-  justify-content: space-between;
-  gap: 10px;
-}
-.skunkworks-asterisk {
-  font-size: 40px;
-  font-weight: 400;
-  color: #e9d88c;
-  line-height: 0.8;
+  align-items: center;
+  min-height: 52px;
+  margin-bottom: 22px;
 }
 .prototype-list {
   display: flex;
@@ -1027,7 +971,6 @@ figcaption > span:last-child {
     gap: 28px;
   }
   .feature h3 {
-    margin-top: 14px;
     font-size: 23px;
   }
   .feature p {

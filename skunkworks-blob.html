@@ -27,9 +27,7 @@
 
     <main id="main">
 
-    <article class="project" id="blob-project" data-dwg="003">
-      <div class="stamp">PROTOTYPE</div>
-
+    <article class="project" id="blob-project">
       <header class="project-header">
         <div>
           <h1 class="project-title">BLOB</h1>
@@ -46,15 +44,15 @@
 
       <table class="spec-table">
         <tr><td>GENRE</td><td>Tactical chain-reaction, hex-grid, turn-based</td></tr>
-        <tr><td>PLATFORM</td><td>Windows x64, self-contained</td></tr>
+        <tr><td>PLATFORM</td><td>Windows x64</td></tr>
         <tr><td>ENGINE</td><td>Godot</td></tr>
         <tr><td>STATUS</td><td>Playable prototype</td></tr>
       </table>
 
       <div class="annotations">
         <p>tap a tile to grow. max stage = cascade into neighbours.</p>
-        <p>two seats: human + human, or human + AI (pluggable).</p>
-        <p>per-blob seeded wobble / ripple: no two look identical.</p>
+        <p>two seats: human + human, or human + AI.</p>
+        <p>every blob wobbles and ripples differently: no two look identical.</p>
         <p>right-drag = orbit, scroll = zoom. wood-grain board.</p>
       </div>
 
@@ -63,15 +61,9 @@
       </div>
     </article>
 
-    <section class="project project-log" id="blob-devlog" aria-labelledby="devlog-title" data-dwg="003">
-      <div class="stamp stamp-log">DEVLOG</div>
-
+    <section class="project" id="blob-devlog" aria-labelledby="devlog-title">
       <header class="project-header">
-        <div>
-          <h2 class="project-title" id="devlog-title">Development log</h2>
-          <div class="project-subtitle">build history</div>
-        </div>
-        <div class="status-tag">1 BUILD</div>
+        <h2 class="project-title" id="devlog-title">Development log</h2>
       </header>
 
       <ol class="log">
@@ -83,22 +75,15 @@
             <div class="log-section"><em>New</em>
               <ul>
                 <li>Hex board with click-to-grow. Push a blob past max stage and it cascades into neighbours: chain reactions do the rest.</li>
-                <li>Two seats: human + human, or human + AI. The AI side is pluggable, so swapping in a stronger opponent later is a one-file change.</li>
-                <li>Blob shader animates ripples and hides the UV seam. Per-instance seeded variation in wobble, growth timing, and body rotation: no two blobs look the same.</li>
+                <li>Two seats: human + human, or human + AI.</li>
+                <li>Blobs ripple, and each one varies in wobble, growth timing, and rotation: no two look the same.</li>
                 <li>Orbit camera: right-drag to rotate, scroll to zoom, pitch clamped so you can't end up underneath the board.</li>
-                <li>Wood-grain board with directional lighting: the table reads as a physical object, not a UI plane.</li>
+                <li>Wood-grain board with directional lighting.</li>
               </ul>
             </div>
-            <span class="log-note">The cascade moment is the hook: you place one safe-looking blob and watch a quarter of the board flip colour. The shader work matters more than it should: same gameplay with flat-shaded discs feels half as interesting.</span>
           </div>
         </li>
       </ol>
-
-      <p class="log-footer">
-        One entry per playable build. Each entry summarises<br>
-        what's new, what's broken, and what it <em>felt like</em> to play.
-      </p>
-
     </section>
 
     <div class="btn-row"><a class="btn" href="skunkworks.html">← ALL EXPERIMENTS</a></div>

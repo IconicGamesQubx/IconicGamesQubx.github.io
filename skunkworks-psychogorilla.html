@@ -27,8 +27,7 @@
 
     <main id="main">
 
-    <article class="project" id="pg-project" data-dwg="002">
-      <div class="stamp">PROTOTYPE</div>
+    <article class="project" id="pg-project">
       <div class="stamp-cancelled">CANCELLED</div>
 
       <header class="project-header">
@@ -42,7 +41,6 @@
       <p class="blurb">
         Single-room stealth. You share a prison cell with a gorilla. Finish your chores
         before the timer runs out, quietly enough that the gorilla doesn't snap.
-        The core tension: get work done vs. don't wake the thing in the corner.
       </p>
 
       <div class="postit">
@@ -55,7 +53,7 @@
 
       <table class="spec-table">
         <tr><td>GENRE</td><td>Stealth, single-room, real-time</td></tr>
-        <tr><td>PLATFORM</td><td>Windows x64, self-contained</td></tr>
+        <tr><td>PLATFORM</td><td>Windows x64</td></tr>
         <tr><td>ENGINE</td><td>Godot</td></tr>
         <tr><td>STATUS</td><td>Cancelled; prototype remains available</td></tr>
       </table>
@@ -63,7 +61,7 @@
       <div class="annotations">
         <p>movement makes noise. so does work.</p>
         <p>noisy tasks: 4s. silent tasks: 10s. pick your poison.</p>
-        <p>gorilla state machine: sleeping → pacing → fixated → enraged</p>
+        <p>gorilla escalates: sleeping → pacing → fixated → enraged</p>
         <p>once enraged, contact = caught</p>
       </div>
 
@@ -72,15 +70,9 @@
       </div>
     </article>
 
-    <section class="project project-log" id="pg-devlog" aria-labelledby="devlog-title" data-dwg="002">
-      <div class="stamp stamp-log">DEVLOG</div>
-
+    <section class="project" id="pg-devlog" aria-labelledby="devlog-title">
       <header class="project-header">
-        <div>
-          <h2 class="project-title" id="devlog-title">Development log</h2>
-          <div class="project-subtitle">build history</div>
-        </div>
-        <div class="status-tag">1 BUILD</div>
+        <h2 class="project-title" id="devlog-title">Development log</h2>
       </header>
 
       <ol class="log">
@@ -96,16 +88,9 @@
                 <li>Cellmate escalates through four states: sleeping, pacing, fixated, enraged. Contact while enraged ends the run.</li>
               </ul>
             </div>
-            <span class="log-note">The four-state escalation is the part that's working: you can feel the room get tighter without a single number on screen. Loss copy is still placeholder. May or may not get a v0.2: that's what skunkworks is for.</span>
           </div>
         </li>
       </ol>
-
-      <p class="log-footer">
-        One entry per playable build. Each entry summarises<br>
-        what's new, what's broken, and what it <em>felt like</em> to play.
-      </p>
-
     </section>
 
     <div class="btn-row"><a class="btn" href="skunkworks.html">← ALL EXPERIMENTS</a></div>
